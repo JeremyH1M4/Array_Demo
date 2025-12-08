@@ -2,7 +2,7 @@
 const Armor = ["Chiha", "Panther", "is", "Cromwell"];
 const tanksA = ["Tiger", "b1-bis", "Sherman", "Churchill"];
 
-tanksA.pop("is");
+tanksA.push("Chiha");
 
 console.log(tanksA);
 
